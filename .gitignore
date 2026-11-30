@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private source material for the portfolio (kept local, never published)
+/PROJECT_BRIEF.md
+/RESUME_CLAIMS_VERIFICATION.md
+/TESTING.md
+/sheltercaselink-project.md
+/sheltercaselink-verification.md
+# raw screenshots and resume drafts in the repo root
+# (the published copies live in public/)
+/*.png
+/*.pdf
