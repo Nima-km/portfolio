@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nima Karimi — portfolio
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 (App Router) + Tailwind CSS v4. Every page is statically generated.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev     # http://localhost:3000
+npm run build
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All copy lives in two files; components only render it.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/content/profile.ts`: name, links, hero, proof points, experience, education, skills
+- `src/content/projects.ts`: the case studies (metrics, highlights, results, images)
 
-## Learn More
+The resume (`public/Nima_Karimi_Resume.pdf`) is the source of truth. When it changes, replace the PDF and update the matching text in `profile.ts`.
 
-To learn more about Next.js, take a look at the following resources:
+Images live in `public/images/<project>/`. ShelterCaseLink screenshots must show demo data only.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploying
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Set `NEXT_PUBLIC_SITE_URL` to the site's origin (for example `https://example.com`) so social preview images resolve to absolute URLs.

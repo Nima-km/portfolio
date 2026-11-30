@@ -1,11 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  
+	// Lets the dev server be opened from another device on the local network.
+	allowedDevOrigins: ["192.168.1.239"],
 };
 
-module.exports = {
-  allowedDevOrigins: ['192.168.1.239'],
-}
 export default nextConfig;
